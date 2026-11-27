@@ -4,21 +4,52 @@
 
 ## About
 
-I build software that helps businesses grow: advertising management, search intelligence, automated video content, and content publishing. My main focus is **ADSMoon**, a platform for managing Google Ads accounts at scale.
+I build software that helps businesses grow: Google Ads management, search and SEO intelligence, automated video and voice content, affiliate review sites, and the everyday tools behind them. My main focus is **ADSMoon**, a platform for managing Google Ads accounts at scale.
 
 ## Projects
 
+### Advertising & search
 | Project | What it does | Status |
 |---|---|---|
 | 🌕 **ADSMoon** | Google Ads management portal for agencies and advertisers | Live |
-| 🎵 **Musicmoon** | AI song covers with original and your own voices | Launching |
+| 💳 **Topmoon** | Google Ads top-up ledger and reconciliation | Live |
+| 🩺 **Pulsemoon** | Campaign health checks and per-product P&L | Live |
 | 🔍 **Searchmoon** | Search and SEO intelligence platform | Live |
-| 🎬 **Videomoon** | Automated short-form video production pipeline | In development |
-| 🏸 **Badminton Vision** | Shuttle tracking and match analysis, web + iPhone | In development |
+| 📚 **Certmoon** | Google Ads certification study app | Live |
+| 💡 **Tubemoon** | YouTube idea and keyword research | Beta |
+
+### Video & content
+| Project | What it does | Status |
+|---|---|---|
+| 🎬 **Videomoon** | Automated short-form video production pipeline | Live |
+| 💬 **Submoon** | Lyric subtitles for short videos | Live |
+| 🎙️ **Voicemoon** | Offline Vietnamese AI voice-over | v0.1 |
+| 🖼️ **Imagemoon** | Local AI illustrations for articles | Internal |
+| 🎵 **Musicmoon** | AI song covers with original AI voices | Planning |
+| 📤 **Postmoon** | Social media posting service | Paused |
+
+### Affiliate sites
+| Project | What it does | Status |
+|---|---|---|
+| 📈 **Hypercheck** | Forex news, broker reviews and Broker Check | In development |
+| 🎧 **BeatMoon** | Reviews of DJ music stores | In development |
+
+### Tools
+| Project | What it does | Status |
+|---|---|---|
+| ⬇️ **Grabmoon** | Video downloader for any platform | v0.1 |
+| 📥 **Fetchmoon** | Download manager for macOS | v0.4 |
+| 🌐 **Livemoon** | Live translated subtitles in Chrome, on-device | Beta |
+
+### Sports, games & more
+| Project | What it does | Status |
+|---|---|---|
+| 🏸 **Badminton Vision** | Shuttle tracking and match analysis, web + iPhone | v0.2 |
 | 🎮 **Badminton Game** | Badminton game | In development |
+| ⚽ **BallMoon** | eFootball review videos and studio | In development |
+| 🏠 **3DMoonHouse** | Describe your needs → a walkable 3D house | v0.1 |
+| 🖨️ **Printmoon** | Image → 3D print files | Prototype |
 | 📸 **Mâm** | Photo sharing app for close friend groups | Prototype |
-| 📈 **Forex Affiliate Blog** | Daily forex news and broker reviews | In development |
-| 👗 **Fashion Affiliate** | US fashion picks and product reviews | In development |
 | 🎥 **Mom Company** | Brand video and 3D animatic for a corporate canteen | In production |
 
 <sub>All repositories are private.</sub>
