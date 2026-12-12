@@ -41,16 +41,12 @@ I build software that helps businesses grow: Google Ads management, search and S
 | 📥 **Fetchmoon** | Download manager for macOS | v0.4 |
 | 🌐 **Livemoon** | Live translated subtitles in Chrome, on-device | Beta |
 
-### Games (Godot 4, built with Claude Code)
+### Games, sports & more
 | Project | What it does | Status |
 |---|---|---|
-| ✨ **[Firefly Home](https://adsmoon.itch.io/firefly-home)** | Cozy 2D platformer: carry your light back to the nest | Released on itch.io |
-| 🏸 **Alley Smash** | Story-mode badminton game, 2D/2.5D, VI/EN | In development |
-| 🔦 **Path of Light** | 2.5D pixel-art light puzzle, 20 levels, VI/EN | v0.2 |
-
-### Sports & more
-| Project | What it does | Status |
-|---|---|---|
+| ✨ **[Firefly Home](https://adsmoon.itch.io/firefly-home)** | Godot game: cozy 2D platformer, carry your light back to the nest | Released on itch.io |
+| 🏸 **Alley Smash** | Godot game: story-mode badminton, 2D/2.5D, VI/EN | In development |
+| 🔦 **Path of Light** | Godot game: 2.5D pixel-art light puzzle, 20 levels, VI/EN | v0.2 |
 | 🏸 **Badminton Vision** | Shuttle tracking and match analysis, web + iPhone | v0.2 |
 | ⚽ **BallMoon** | eFootball review videos and studio | In development |
 | 🏠 **3DMoonHouse** | Describe your needs → a walkable 3D house | v0.1 |
