@@ -4,7 +4,7 @@
 
 ## About
 
-I build software that helps businesses grow: Google Ads management, search and SEO intelligence, automated video and voice content, affiliate review sites, and the everyday tools behind them. My main focus is **ADSMoon**, a platform for managing Google Ads accounts at scale.
+I build software that helps businesses grow: Google Ads management, search and SEO intelligence, automated video and voice content, affiliate review sites, indie games, and the everyday tools behind them. My main focus is **ADSMoon**, a platform for managing Google Ads accounts at scale.
 
 ## Projects
 
@@ -41,11 +41,17 @@ I build software that helps businesses grow: Google Ads management, search and S
 | 📥 **Fetchmoon** | Download manager for macOS | v0.4 |
 | 🌐 **Livemoon** | Live translated subtitles in Chrome, on-device | Beta |
 
-### Sports, games & more
+### Games (Godot 4, built with Claude Code)
+| Project | What it does | Status |
+|---|---|---|
+| ✨ **[Firefly Home](https://adsmoon.itch.io/firefly-home)** | Cozy 2D platformer: carry your light back to the nest | Released on itch.io |
+| 🏸 **Alley Smash** | Story-mode badminton game, 2D/2.5D, VI/EN | In development |
+| 🔦 **Path of Light** | 2.5D pixel-art light puzzle, 20 levels, VI/EN | v0.2 |
+
+### Sports & more
 | Project | What it does | Status |
 |---|---|---|
 | 🏸 **Badminton Vision** | Shuttle tracking and match analysis, web + iPhone | v0.2 |
-| 🎮 **Badminton Game** | Badminton game | In development |
 | ⚽ **BallMoon** | eFootball review videos and studio | In development |
 | 🏠 **3DMoonHouse** | Describe your needs → a walkable 3D house | v0.1 |
 | 🖨️ **Printmoon** | Image → 3D print files | Prototype |
@@ -59,6 +65,7 @@ I build software that helps businesses grow: Google Ads management, search and S
 ![JavaScript](https://img.shields.io/badge/JavaScript-0f1b33?style=flat-square&logo=javascript&logoColor=e7cf8a)
 ![Node.js](https://img.shields.io/badge/Node.js-0f1b33?style=flat-square&logo=nodedotjs&logoColor=e7cf8a)
 ![Python](https://img.shields.io/badge/Python-0f1b33?style=flat-square&logo=python&logoColor=e7cf8a)
+![Godot](https://img.shields.io/badge/Godot%204-0f1b33?style=flat-square&logo=godotengine&logoColor=e7cf8a)
 ![Swift](https://img.shields.io/badge/Swift-0f1b33?style=flat-square&logo=swift&logoColor=e7cf8a)
 ![SQLite](https://img.shields.io/badge/SQLite-0f1b33?style=flat-square&logo=sqlite&logoColor=e7cf8a)
 ![Google Ads](https://img.shields.io/badge/Google%20Ads%20API-0f1b33?style=flat-square&logo=googleads&logoColor=e7cf8a)
